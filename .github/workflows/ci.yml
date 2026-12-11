@@ -13,6 +13,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: 安装运行依赖
+        run: npm ci --omit=dev
       - name: 核对第一候选
         env:
           APPDATA: ${{ runner.temp }}
