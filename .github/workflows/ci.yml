@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  engine:
+    name: 候选检查
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 核对第一候选
+        env:
+          APPDATA: ${{ runner.temp }}
+        run: node --experimental-strip-types ime/broker/broker.mjs --ci

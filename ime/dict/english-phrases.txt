@@ -1,0 +1,804 @@
+thank you	140
+good morning	136
+good night	132
+good afternoon	128
+see you	130
+see you later	124
+how are you	128
+nice to meet you	126
+excuse me	124
+i am sorry	122
+thank you very much	120
+you are welcome	118
+no problem	116
+of course	114
+by the way	112
+as soon as possible	110
+in my opinion	108
+on the other hand	106
+for example	112
+a lot of	108
+looking forward	110
+let me know	108
+make sure	106
+find out	104
+come back	104
+go ahead	102
+right now	108
+at least	106
+at all	100
+each other	102
+one another	90
+according to	100
+because of	104
+instead of	100
+in front of	98
+next to	96
+out of	94
+such as	96
+so that	94
+even though	92
+as well	100
+as well as	98
+would like	104
+could you	100
+would you	98
+please let me know	102
+have a nice day	110
+take care	108
+good luck	108
+best regards	104
+kind regards	100
+looking forward to	108
+get in touch	96
+keep in touch	98
+sounds good	100
+that is fine	90
+i think so	96
+i don't know	98
+what do you think	96
+let us go	90
+come on	94
+hold on	92
+hang on	90
+turn on	88
+turn off	88
+sign in	96
+sign up	96
+log in	96
+log out	90
+set up	92
+pick up	90
+give up	88
+find out	90
+work out	88
+check out	86
+carry on	84
+go on	86
+put on	80
+take off	82
+good idea	100
+no worries	98
+you are right	96
+i agree	94
+i see	90
+got it	96
+well done	94
+congratulations	100
+happy birthday	102
+merry christmas	96
+happy new year	98
+see you tomorrow	104
+talk to you later	100
+have a good one	92
+all the best	94
+best wishes	92
+with best regards	88
+please find attached	80
+as soon as	86
+in order to	90
+due to	88
+in addition	86
+for instance	84
+on time	90
+in time	88
+at the moment	86
+right away	90
+once again	84
+over there	82
+over here	80
+any time	78
+next time	84
+last time	80
+this time	82
+every day	88
+every time	80
+a few	84
+a little	82
+a bit	80
+kind of	78
+sort of	74
+lots of	86
+plenty of	80
+one of	78
+part of	76
+end of	72
+beginning of	70
+in the morning	90
+in the evening	88
+in the afternoon	86
+at night	84
+this morning	88
+last night	86
+next week	88
+last week	84
+next month	80
+this year	82
+last year	78
+how much	90
+how many	88
+how long	84
+how about	86
+what about	84
+why not	80
+of course not	78
+not at all	82
+you are welcome	90
+no thank you	80
+yes please	82
+help me	88
+call me	84
+tell me	86
+show me	82
+let me	84
+give me	80
+send me	78
+email me	76
+text me	74
+meet you	80
+miss you	78
+love you	76
+need you	70
+want to	88
+going to	90
+have to	88
+used to	80
+able to	78
+supposed to	74
+about to	76
+try to	80
+want you	70
+thank you so much	108
+see you soon	104
+talk soon	96
+catch you later	90
+good to see you	98
+nice to see you	96
+long time no see	94
+what is your name	90
+my name is	88
+where are you	86
+how is it going	92
+what is up	84
+never mind	86
+it depends	80
+i hope so	84
+i hope not	76
+sounds great	90
+that works	82
+no worries at all	76
+please reply	74
+looking forward to hearing	86
+please confirm	78
+as discussed	72
+per my last email	60
+just checking in	70
+follow up	76
+circle back	60
+touch base	64
+moving forward	70
+at your earliest convenience	68
+please advise	72
+let me check	80
+i will check	78
+be right back	82
+on my way	84
+almost there	76
+see you there	80
+good job	96
+well played	70
+fair enough	74
+makes sense	82
+i understand	84
+i don't understand	80
+could you please	92
+would you please	88
+thank you for your help	96
+thanks a lot	100
+thanks so much	98
+many thanks	90
+cheers	70
+best	60
+regards	64
+sincerely	66
+yours truly	50
+to whom it may concern	58
+dear sir	60
+dear madam	56
+hello there	80
+hi there	82
+good evening	100
+welcome back	84
+after you	70
+excuse me please	78
+i am fine	80
+i am good	78
+not bad	76
+pretty good	74
+very good	80
+so so	60
+me too	78
+me neither	70
+same here	72
+count me in	68
+i am in	70
+let us do it	72
+here you go	76
+there you go	74
+you got it	78
+no doubt	70
+for sure	76
+sure thing	74
+my pleasure	80
+with pleasure	72
+any questions	70
+let me know if	78
+feel free	76
+feel free to	74
+do not hesitate	68
+please do not hesitate	66
+as you know	70
+as you can see	68
+in other words	74
+that is to say	66
+on the contrary	64
+in contrast	62
+for this reason	70
+as a result	76
+in conclusion	68
+to sum up	64
+in summary	66
+first of all	80
+last but not least	72
+on the one hand	70
+at the same time	74
+in the meantime	68
+from time to time	66
+once in a while	64
+all of a sudden	62
+as a matter of fact	68
+to be honest	76
+to tell the truth	70
+believe it or not	64
+it goes without saying	58
+needless to say	60
+in fact	78
+of course yes	60
+by all means	64
+by no means	62
+in no way	58
+on purpose	66
+by accident	64
+on purpose	60
+in person	70
+face to face	68
+side by side	60
+step by step	72
+one by one	66
+day by day	64
+little by little	66
+more or less	70
+sooner or later	68
+now and then	60
+here and there	58
+up and down	56
+back and forth	60
+pros and cons	64
+dos and donts	50
+ins and outs	52
+bits and pieces	54
+trial and error	58
+safe and sound	60
+short and sweet	52
+null and void	40
+wear and tear	48
+rules and regulations	56
+terms and conditions	60
+questions and answers	58
+black and white	52
+salt and pepper	40
+bread and butter	48
+fish and chips	44
+rock and roll	46
+sci fi	40
+good morning everyone	90
+thank you everyone	84
+see you next time	92
+have a great day	96
+have a good night	90
+sleep well	78
+drive safe	72
+take it easy	76
+calm down	70
+slow down	72
+hurry up	74
+watch out	72
+look out	68
+be careful	80
+good luck to you	78
+all the best to you	72
+best of luck	76
+fingers crossed	64
+break a leg	50
+bless you	60
+god bless	48
+happy holidays	70
+happy anniversary	64
+congratulations to you	72
+well done everyone	68
+great job	90
+nice work	82
+good work	84
+keep it up	76
+keep going	74
+you can do it	80
+i believe in you	66
+do your best	72
+try your best	70
+give it a try	74
+have a try	68
+let me try	70
+i will try	72
+no idea	74
+good question	80
+good point	82
+fair point	70
+that is true	76
+that is right	74
+that is correct	70
+exactly right	68
+absolutely right	66
+you bet	64
+you wish	50
+dream on	46
+come again	48
+say again	52
+pardon me	70
+i beg your pardon	64
+sorry about that	78
+my apologies	76
+i apologize	78
+please forgive me	66
+it is okay	80
+it is fine	78
+that is okay	80
+never mind that	60
+forget it	64
+leave it	58
+drop it	52
+let it go	66
+move on	70
+carry on please	60
+after all	72
+above all	68
+in particular	66
+in general	70
+in detail	64
+in short	68
+in brief	62
+in practice	60
+in theory	58
+in reality	64
+in public	60
+in private	58
+in advance	72
+in return	60
+in charge	64
+in common	62
+in touch	70
+out of date	60
+out of order	58
+out of stock	56
+out of control	54
+under control	60
+under construction	48
+under pressure	52
+at risk	54
+at stake	46
+at home	70
+at work	72
+at school	68
+at the office	64
+on the phone	66
+on the way	74
+on the road	60
+on the internet	62
+on social media	54
+by email	64
+by phone	62
+by the way guys	50
+just a moment	72
+one moment	74
+one second	76
+wait a minute	70
+wait a second	72
+hold on a second	70
+i am coming	68
+be there soon	66
+on my way now	64
+almost done	70
+all done	72
+that is all	68
+nothing else	60
+anything else	66
+something else	62
+everything else	52
+someone else	58
+nobody else	50
+what else	64
+where else	52
+who else	56
+how else	48
+why else	44
+which one	70
+this one	74
+that one	74
+the other one	66
+another one	64
+the same one	60
+a new one	62
+the first one	64
+the last one	62
+the next one	60
+the best one	66
+the right one	64
+the wrong one	60
+good one	68
+nice one	72
+great one	60
+bad one	48
+big one	52
+small one	52
+old one	46
+new one	58
+real one	44
+only one	56
+every one	60
+each one	54
+any one	50
+no one	64
+someone	70
+anyone	68
+everyone	74
+everything	72
+something	74
+anything	70
+nothing	72
+somewhere	64
+anywhere	62
+everywhere	66
+nowhere	58
+somehow	60
+anyhow	48
+anyway	76
+anywhere else	46
+sometime	58
+sometimes	72
+always	80
+never	78
+often	76
+usually	74
+rarely	60
+seldom	52
+already	78
+still	76
+yet	70
+just	80
+only	78
+also	80
+too	76
+very	82
+really	80
+quite	72
+pretty	68
+rather	60
+almost	74
+enough	76
+again	78
+once	70
+twice	60
+please	96
+thanks	100
+thank	90
+hello	100
+hi	96
+hey	80
+goodbye	96
+bye	94
+okay	90
+ok	92
+yes	96
+no	94
+maybe	80
+perhaps	70
+probably	74
+certainly	68
+definitely	76
+absolutely	74
+exactly	76
+sure	88
+sorry	92
+welcome	90
+please	88
+computer	80
+internet	78
+email	82
+message	78
+meeting	80
+schedule	74
+project	78
+report	74
+document	70
+password	72
+account	74
+website	72
+software	70
+application	64
+download	68
+upload	60
+update	70
+install	64
+delete	62
+save	70
+open	72
+close	68
+search	74
+click	66
+button	60
+window	62
+file	70
+folder	64
+picture	66
+video	68
+music	64
+phone	76
+number	70
+address	72
+name	78
+time	80
+today	84
+tomorrow	86
+yesterday	80
+morning	78
+evening	74
+night	76
+week	74
+month	70
+year	74
+people	78
+friend	76
+family	74
+work	80
+home	78
+school	72
+office	70
+company	72
+business	68
+money	74
+price	66
+question	76
+answer	74
+problem	76
+idea	78
+plan	74
+help	86
+please help	80
+can you	84
+could you help	78
+i need	82
+i want	80
+i like	78
+i love	72
+i know	80
+i think	84
+i feel	70
+i hope	76
+i will	82
+i can	80
+i cannot	72
+we can	74
+we should	76
+we need	74
+they are	72
+he is	70
+she is	70
+it is	78
+there is	76
+there are	74
+this is	82
+that is	82
+what is	80
+where is	76
+who is	72
+when is	70
+why is	68
+how is	74
+good	90
+great	88
+nice	86
+fine	80
+bad	60
+happy	78
+sad	52
+angry	46
+tired	58
+hungry	52
+ready	74
+busy	70
+free	72
+important	76
+possible	74
+available	72
+necessary	66
+different	70
+same	74
+better	76
+best	80
+worse	48
+worst	46
+more	74
+less	66
+most	70
+least	58
+new	76
+old	64
+young	58
+big	66
+small	66
+long	64
+short	64
+high	60
+low	58
+fast	64
+slow	56
+early	62
+late	64
+easy	70
+hard	66
+simple	64
+difficult	62
+right	78
+wrong	64
+true	70
+false	52
+real	60
+surely	50
+quickly	60
+slowly	52
+carefully	58
+together	72
+alone	54
+already done	50
+not yet	68
+right now please	60
+as soon as you can	70
+let me know later	64
+talk to you soon	80
+see you later today	60
+have a wonderful day	72
+wish you all the best	66
+thank you for coming	70
+thank you for waiting	72
+sorry for the delay	74
+sorry to bother you	70
+sorry to interrupt	64
+may i help you	72
+can i help you	78
+how can i help	76
+what can i do	70
+is there anything	64
+do you need	68
+do you want	66
+would you like	80
+i would like	82
+i would love	60
+that would be great	74
+that sounds good	80
+that sounds great	76
+i am looking forward	70
+we are looking forward	64
+please take a look	72
+please have a look	70
+please let us know	74
+please keep me posted	66
+keep me updated	68
+i will get back	72
+i will let you know	76
+i will send it	64
+i have sent	60
+please see attached	62
+please see below	64
+as mentioned	60
+as requested	66
+as agreed	64
+as planned	60
+on schedule	62
+behind schedule	52
+ahead of schedule	54
+in progress	60
+work in progress	56
+to do	64
+follow up on	62
+circle back later	40
+ping me	48
+loop me in	46
+fyi	50
+asap	70
+eod	48
+eow	36
+cob	30
+rsvp	40
+faq	44
+pdf	50
+url	42
+wifi	60
+app	58
+ok thanks	80
+ok sure	74
+ok got it	78
+thanks again	84
+thanks in advance	80
+much appreciated	76
+highly appreciated	60
+greatly appreciated	58
+warm regards	70
+kind regards to you	50
+best regards to you	56
+yours sincerely	52
+with kind regards	54
+looking forward to your reply	72
+waiting for your reply	66
+please get back to me	74
+get back to me	76
+call me back	70
+text me back	60
+email me back	58
+write me back	52
+see you at the meeting	60
+see you in the office	56
+meet you there	64
+i will be there	70
+count on me	60
+leave it to me	62
+i can handle it	58
+no problem at all	80
+happy to help	84
+glad to help	78
+my pleasure to help	60
+you are very welcome	70
+anytime	72
+speak soon	74
+until next time	68
+take care of yourself	60
+stay safe	70
+stay healthy	58
+have fun	72
+enjoy your day	74
+enjoy your weekend	76
+have a good weekend	84
+happy weekend	70
+good weekend	66
+see you monday	60
+see you tomorrow morning	64
+good night sleep well	50
+sweet dreams	48

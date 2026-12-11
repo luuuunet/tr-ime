@@ -1,0 +1,137 @@
+# 领域补充。词、拼音、权重、类别用制表符分开。已有强词不会被压低。
+# 城市与地名
+北京地铁	bei jing di tie	160	place
+上海地铁	shang hai di tie	160	place
+广州地铁	guang zhou di tie	160	place
+深圳地铁	shen zhen di tie	160	place
+陆家嘴	lu jia zui	160	place
+春熙路	chun xi lu	160	place
+解放碑	jie fang bei	160	place
+夫子庙	fu zi miao	160	place
+宽窄巷子	kuan zhai xiang zi	160	place
+外滩	wai tan	160	place
+天河城	tian he cheng	150	place
+万达广场	wan da guang chang	160	place
+大学城	da xue cheng	150	place
+五道口	wu dao kou	150	place
+三里屯	san li tun	150	place
+# 自然科学与医学
+量子纠缠	liang zi jiu chan	170	medical
+量子计算	liang zi ji suan	170	tech
+量子力学	liang zi li xue	160	tech
+薛定谔	xue ding e	160	person
+希格斯玻色子	xi ge si bo se zi	150	tech
+元素周期表	yuan su zhou qi biao	160	tech
+牛顿力学	niu dun li xue	150	tech
+相对论	xiang dui lun	160	tech
+黑洞	hei dong	160	tech
+超新星	chao xin xing	150	tech
+光合作用	guang he zuo yong	160	tech
+脱氧核糖核酸	tuo yang he tang he suan	160	medical
+染色体	ran se ti	160	medical
+青蒿素	qing hao su	170	medical
+青霉素	qing mei su	170	medical
+阿司匹林	a si pi lin	170	medical
+阿莫西林	a mo xi lin	170	medical
+奥司他韦	ao si ta wei	170	medical
+布洛芬	bu luo fen	170	medical
+胰岛素	yi dao su	170	medical
+连花清瘟	lian hua qing wen	170	medical
+板蓝根	ban lan gen	160	medical
+六味地黄丸	liu wei di huang wan	160	medical
+中草药	zhong cao yao	160	medical
+中医药	zhong yi yao	160	medical
+针灸	zhen jiu	150	medical
+推拿	tui na	150	medical
+高血压	gao xue ya	160	medical
+糖尿病	tang niao bing	160	medical
+冠心病	guan xin bing	150	medical
+抗生素	kang sheng su	160	medical
+疫苗	yi miao	150	medical
+核酸检测	he suan jian ce	170	medical
+临床试验	lin chuang shi yan	150	medical
+# 工程与计算机
+人工智能	ren gong zhi neng	170	tech
+机器学习	ji qi xue xi	170	tech
+深度学习	shen du xue xi	170	tech
+大语言模型	da yu yan mo xing	170	tech
+卷积神经网络	juan ji shen jing wang luo	160	tech
+操作系统	cao zuo xi tong	160	tech
+数据库	shu ju ku	160	tech
+数据结构	shu ju jie gou	160	tech
+编程语言	bian cheng yu yan	160	tech
+软件工程	ruan jian gong cheng	160	tech
+云计算	yun ji suan	170	tech
+区块链	qu kuai lian	160	tech
+网络安全	wang luo an quan	160	tech
+单片机	dan pian ji	160	tech
+嵌入式	qian ru shi	160	tech
+微服务	wei fu wu	150	tech
+钢筋混凝土	gang jin hun ning tu	160	tech
+傅里叶变换	fu li ye bian huan	160	tech
+新能源汽车	xin neng yuan qi che	160	tech
+光伏发电	guang fu fa dian	160	tech
+芯片	xin pian	160	tech
+# 社科与人文
+民法典	min fa dian	170	legal
+刑法	xing fa	160	legal
+行政处罚法	xing zheng chu fa fa	160	legal
+股指期货	gu zhi qi huo	160	finance
+市盈率	shi ying lv	150	finance
+李白	li bai	160	person
+杜甫	du fu	160	person
+静夜思	jing ye si	160	poem
+唐诗三百首	tang shi san bai shou	160	poem
+一心一意	yi xin yi yi	150	idiom
+儒家	ru jia	150	poem
+道家	dao jia	150	poem
+佛学	fo xue	150	poem
+般若	bo re	150	poem
+资本论	zi ben lun	160	poem
+史记	shi ji	160	poem
+# 农林渔畜
+杂交水稻	za jiao shui dao	170	animal
+袁隆平	yuan long ping	170	person
+水稻	shui dao	150	animal
+小麦	xiao mai	160	animal
+玉米	yu mi	160	animal
+大豆	da dou	160	animal
+棉花	mian hua	150	animal
+茶叶	cha ye	150	food
+对虾	dui xia	150	animal
+奶牛	nai niu	150	animal
+生猪	sheng zhu	150	animal
+水产养殖	shui chan yang zhi	160	animal
+园艺	yuan yi	140	animal
+温室大棚	wen shi da peng	160	animal
+# 生活
+宫保鸡丁	gong bao ji ding	160	food
+麻婆豆腐	ma po dou fu	160	food
+蜜雪冰城	mi xue bing cheng	170	food
+瑞幸咖啡	rui xing ka fei	170	food
+拼多多	pin duo duo	160	commerce
+美团	mei tuan	160	commerce
+外卖	wai mai	150	food
+快递	kuai di	150	commerce
+直播带货	zhi bo dai huo	170	commerce
+绝绝子	jue jue zi	160	common
+内卷	nei juan	160	common
+躺平	tang ping	160	common
+破防	po fang	150	common
+社死	she si	160	common
+华为	hua wei	160	commerce
+# 娱乐与运动
+流浪地球	liu lang di qiu	170	game
+长津湖	chang jin hu	160	game
+哪吒之魔童降世	ne zha zhi mo tong jiang shi	160	game
+周杰伦	zhou jie lun	170	person
+奥特曼	ao te man	150	game
+原神	yuan shen	170	game
+王者荣耀	wang zhe rong yao	170	game
+黑神话悟空	hei shen hua wu kong	170	game
+英雄联盟	ying xiong lian meng	160	game
+奥运会	ao yun hui	160	game
+世界杯	shi jie bei	160	game
+乒乓球	ping pang qiu	160	game
+篮球	lan qiu	140	game
+足球	zu qiu	140	game

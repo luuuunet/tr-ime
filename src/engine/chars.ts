@@ -1,0 +1,504 @@
+const RAW = `
+a 啊阿
+ai 爱矮挨癌艾
+an 安案按暗岸
+ang 昂
+ao 奥澳傲熬
+ba 把八吧巴拔霸坝爸罢
+bai 白百败摆拜
+ban 办半版班般板伴
+bang 帮邦榜棒
+bao 报保包宝抱暴爆薄
+bei 被北备背杯悲倍
+ben 本奔苯
+beng 蹦泵
+bi 比必笔毕币避闭壁鼻彼逼
+bian 边变便遍编辩辨扁
+biao 表标彪
+bie 别
+bin 宾滨斌
+bing 并病兵冰丙
+bo 波博播拨伯薄玻
+bu 不部步布补
+ca 擦
+cai 才材采菜财彩裁
+can 参残餐惭
+cang 藏仓苍
+cao 草操曹
+ce 策测侧册
+ceng 层曾
+cha 查差茶插察
+chai 拆柴
+chan 产颤禅
+chang 长常场厂唱畅昌
+chao 超朝潮抄
+che 车彻撤
+chen 陈沉称趁
+cheng 成城程承称乘诚
+chi 持吃尺迟池赤驰弛
+chong 重充冲崇
+chou 抽愁筹仇
+chu 出处初除楚触储
+chuan 传川船穿串
+chuang 创窗床
+chui 吹垂
+chun 春纯唇
+chuo 绰
+ci 此次词刺辞磁
+cong 从聪丛
+cou 凑
+cu 粗促
+cuan 窜
+cui 催脆翠
+cun 存村寸
+cuo 错措挫
+da 大打达答搭
+dai 代带待袋戴贷
+dan 但单担弹淡蛋旦
+dang 当党档
+dao 到道倒导岛盗
+de 的得地德
+dei 得
+deng 等灯登
+di 地第低底抵递滴弟帝
+dian 点电店典垫
+diao 调掉钓
+die 跌叠
+ding 定订顶丁
+diu 丢
+dong 动东懂冬董洞
+dou 都斗豆抖
+du 度独读毒杜渡
+duan 段短断端
+dui 对队
+dun 顿吨
+duo 多夺朵躲
+e 额恶俄饿
+ei 诶
+en 恩
+er 而二儿尔耳
+fa 发法罚乏
+fan 反返犯饭泛翻范繁
+fang 方放房防访纺
+fei 非飞费废肥
+fen 分份粉奋愤
+feng 风封丰峰锋
+fo 佛
+fou 否
+fu 服副福富府复父付负妇附幅傅
+ga 嘎
+gai 该改盖概
+gan 感干敢赶甘
+gang 刚钢港纲岗
+gao 高告搞稿
+ge 个各歌格革隔葛割
+gei 给
+gen 跟根
+geng 更耕
+gong 工公共功供宫攻
+gou 够购构狗沟
+gu 古股骨故顾固谷鼓
+gua 挂瓜刮
+guai 怪拐
+guan 关管观官馆惯冠
+guang 光广
+gui 规贵归鬼桂柜
+gun 滚
+guo 国过果郭锅
+ha 哈
+hai 还海害孩
+han 汉含寒韩函
+hang 行航杭
+hao 好号毫豪耗浩
+he 和合何河核贺喝
+hei 黑
+hen 很恨
+heng 横恒衡
+hong 红洪宏
+hou 后候厚侯
+hu 护乎呼胡虎湖互户
+hua 话化花华画划滑
+huai 坏怀
+huan 换环欢还患
+huang 黄皇荒慌
+hui 会回汇辉灰惠挥绘
+hun 混婚魂
+huo 或活火获货伙
+ji 机及己记计济既继集级极际击基积激绩吉急季剂技寄迹
+jia 家加价假架甲佳驾
+jian 见间件建健检简坚监减尖剑渐践
+jiang 将讲江降奖强
+jiao 教叫较交角脚焦矫
+jie 接节结解界街阶截洁借届
+jin 进金近尽紧仅劲锦禁
+jing 经精京境静景警竞净镜
+jiong 窘
+jiu 就九久酒旧救究
+ju 局举具据句居巨聚拒距剧
+juan 卷捐
+jue 决绝觉掘
+jun 军均君菌
+ka 卡
+kai 开
+kan 看刊砍
+kang 康抗
+kao 考靠
+ke 可科克客课刻
+ken 肯
+keng 坑
+kong 空控孔
+kou 口
+ku 苦哭库
+kuai 快块
+kuan 宽款
+kuang 况框矿
+kui 亏愧
+kun 困
+kuo 扩括
+la 拉啦
+lai 来
+lan 蓝兰拦栏
+lang 浪郎
+lao 老劳
+le 了乐
+lei 类累雷
+leng 冷
+li 里理力立利历例离丽礼厉励粒锂
+lian 连联脸练炼链
+liang 两量良亮辆
+liao 了料疗
+lie 列烈
+lin 林临邻
+ling 领令另灵零龄
+liu 六流留刘
+long 龙隆
+lou 楼漏
+lu 路录陆露鲁
+lv 律率绿虑滤旅
+lve 略
+luan 乱
+lun 论轮
+luo 落罗逻络
+ma 马吗妈
+mai 买卖
+man 满慢漫
+mang 忙
+mao 毛冒贸
+me 么
+mei 没每美妹
+men 们门
+meng 梦猛
+mi 米密秘迷
+mian 面免棉
+miao 妙描
+mie 灭
+min 民敏
+ming 名明命
+mo 模末莫默墨磨
+mu 目母木幕牧墓
+na 那哪拿纳
+nai 乃耐奶
+nan 南难男
+nao 脑闹
+ne 呢
+nei 内
+neng 能
+ni 你尼泥拟逆
+nian 年念
+niang 娘
+niao 鸟
+nin 您
+ning 宁
+niu 牛
+nong 农浓
+nu 努怒
+nv 女
+nuan 暖
+nuo 诺
+o 哦
+ou 欧偶
+pa 怕爬
+pai 排派拍牌
+pan 判盘盼
+pang 旁
+pao 跑炮
+pei 配陪培赔
+pen 喷
+peng 朋膨
+pi 批皮披
+pian 片篇偏
+piao 票漂
+pin 品拼贫
+ping 平评凭屏
+po 破迫坡
+pu 普铺谱
+qi 其起气期七器企奇齐启汽
+qia 恰
+qian 前钱千签潜迁浅
+qiang 强墙抢
+qiao 桥悄巧
+qie 且切
+qin 亲侵勤
+qing 情清请轻青庆氢
+qiong 穷
+qiu 求球秋
+qu 去取区曲趣
+quan 全权圈券泉
+que 确却缺
+qun 群
+ran 然燃染
+rang 让
+rao 扰绕
+re 热
+ren 人认任仁
+reng 仍
+ri 日
+rong 容融荣溶
+rou 肉柔
+ru 如入
+ruan 软
+rui 瑞锐
+run 润
+ruo 若弱
+sa 撒
+sai 赛
+san 三散
+sang 桑
+sao 扫
+se 色
+sen 森
+sha 沙杀
+shai 晒
+shan 山善闪
+shang 上商伤尚
+shao 少绍
+she 社设射涉舍
+shei 谁
+shen 身深神什审申甚
+sheng 生声省胜升盛
+shi 是时十事实使世市式识始示势师史适室视试石食失施释
+shou 手受收首守授售
+shu 数书术树属输熟述束舒
+shua 刷
+shuai 甩
+shuang 双
+shui 水谁税睡
+shun 顺
+shuo 说
+si 四思司私死似
+song 送松
+sou 搜
+su 速素苏诉俗
+suan 算酸
+sui 随岁虽
+sun 损孙
+suo 所索缩锁
+ta 他她它踏
+tai 太台态
+tan 谈弹探坦碳
+tang 堂糖唐躺
+tao 讨套逃
+te 特
+teng 腾疼
+ti 体提题替
+tian 天田填
+tiao 条调跳
+tie 铁贴
+ting 听停庭厅
+tong 同通统痛童
+tou 头投透偷
+tu 图土突途
+tuan 团
+tui 推退
+tun 吞
+tuo 托脱
+wa 挖瓦
+wai 外
+wan 万完晚玩弯
+wang 网往王望忘
+wei 为位未委维卫围威微味
+wen 文问闻稳温
+weng 翁
+wo 我
+wu 无五物务武误屋
+xi 西系习喜细息希析席洗戏
+xia 下夏吓
+xian 先现线显限县险献鲜
+xiang 想向相象像项香响
+xiao 小笑校效消销晓
+xie 写些谢协械
+xin 新心信欣薪
+xing 行性形星兴型醒
+xiong 雄胸熊
+xiu 修秀休
+xu 需许续须虚序绪
+xuan 选宣旋悬
+xue 学血雪
+xun 训寻迅询循
+ya 压呀牙亚雅
+yan 言眼研验严演烟沿
+yang 样阳养洋杨
+yao 要药摇邀
+ye 也业夜叶页液
+yi 一以已意义议易医依艺益移仪
+yin 因音银引印隐
+ying 应英影营迎硬
+yo 哟
+yong 用永拥勇涌
+you 有又由游友右优油
+yu 于与语育余预遇域雨鱼玉
+yuan 元原员远院源园愿圆
+yue 月越约乐阅跃
+yun 云运允晕
+za 杂
+zai 在再载灾
+zan 咱赞暂
+zang 脏
+zao 早造遭
+ze 则责择
+zei 贼
+zen 怎
+zeng 增赠
+zha 扎炸
+zhai 摘窄债
+zhan 站占战展
+zhang 张章长掌涨账
+zhao 找照招
+zhe 这着者折
+zhen 真阵镇针振诊
+zheng 正政证整争征
+zhi 之只知直制治志致置质指止纸支智值职
+zhong 中重种终钟众
+zhou 周州洲
+zhu 主住注助著逐祝筑
+zhua 抓
+zhuan 转专砖
+zhuang 装状庄
+zhui 追
+zhun 准
+zhuo 桌捉
+zi 子自字资紫
+zong 总宗综
+zou 走
+zu 组足族阻
+zuan 钻
+zui 最嘴罪
+zun 尊遵
+zuo 作做坐左座
+`
+
+export const SYLLABLE_CHARS: Record<string, string> = {}
+export const CHAR_PINYIN: Record<string, string> = {}
+
+for (const line of RAW.trim().split('\n')) {
+  const [syllable, chars] = line.trim().split(/\s+/)
+  if (!syllable || !chars) continue
+  SYLLABLE_CHARS[syllable] = chars
+  for (const char of chars) {
+    if (!CHAR_PINYIN[char]) CHAR_PINYIN[char] = syllable
+  }
+}
+
+const POLYPHONES: Record<string, string> = {
+  行: 'xing',
+  长: 'chang',
+  乐: 'le',
+  还: 'hai',
+  得: 'de',
+  地: 'di',
+  着: 'zhe',
+  了: 'le',
+  的: 'de',
+  为: 'wei',
+  发: 'fa',
+  数: 'shu',
+  重: 'zhong',
+  都: 'dou',
+  干: 'gan',
+  中: 'zhong',
+  调: 'diao',
+  参: 'can',
+  系: 'xi',
+  差: 'cha',
+  曾: 'ceng',
+  强: 'qiang',
+  降: 'jiang',
+  率: 'lv',
+  模: 'mo',
+  便: 'bian',
+  传: 'chuan',
+  处: 'chu',
+  当: 'dang',
+  给: 'gei',
+  和: 'he',
+  会: 'hui',
+  假: 'jia',
+  间: 'jian',
+  将: 'jiang',
+  教: 'jiao',
+  结: 'jie',
+  解: 'jie',
+  觉: 'jue',
+  看: 'kan',
+  空: 'kong',
+  量: 'liang',
+  没: 'mei',
+  难: 'nan',
+  宁: 'ning',
+  片: 'pian',
+  漂: 'piao',
+  屏: 'ping',
+  切: 'qie',
+  亲: 'qin',
+  曲: 'qu',
+  圈: 'quan',
+  少: 'shao',
+  舍: 'she',
+  什: 'shen',
+  识: 'shi',
+  似: 'si',
+  宿: 'su',
+  台: 'tai',
+  体: 'ti',
+  同: 'tong',
+  委: 'wei',
+  鲜: 'xian',
+  相: 'xiang',
+  兴: 'xing',
+  血: 'xue',
+  压: 'ya',
+  要: 'yao',
+  应: 'ying',
+  与: 'yu',
+  员: 'yuan',
+  约: 'yue',
+  载: 'zai',
+  择: 'ze',
+  占: 'zhan',
+  涨: 'zhang',
+  正: 'zheng',
+  只: 'zhi',
+  种: 'zhong',
+  转: 'zhuan',
+  作: 'zuo',
+}
+
+for (const [char, syllable] of Object.entries(POLYPHONES)) {
+  CHAR_PINYIN[char] = syllable
+}
+
+export function phrasePinyin(text: string): string | null {
+  const parts: string[] = []
+  for (const char of text) {
+    if (/\s/.test(char)) continue
+    if (/[0-9]/.test(char)) continue
+    if (/[A-Za-z]/.test(char)) {
+      parts.push(char.toLowerCase())
+      continue
+    }
+    const syllable = CHAR_PINYIN[char]
+    if (!syllable) return null
+    parts.push(syllable)
+  }
+  return parts.length ? parts.join(' ') : null
+}

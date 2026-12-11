@@ -1,0 +1,263 @@
+:root {
+  color: #173024;
+  background: #e7f6ee;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #173024;
+  --muted: #5d7568;
+  --line: #d5e6dc;
+  --paper: #f7fbf8;
+  --seal: #07c160;
+  --pine: #05964c;
+  --gold: #05964c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(7, 193, 96, 0.16), transparent 32%),
+    linear-gradient(180deg, #eef8f2 0%, #e4f3ea 100%);
+}
+
+button, input, textarea { font: inherit; color: inherit; }
+
+button { cursor: pointer; }
+
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  padding: 18px 28px 12px;
+}
+
+.brand { display: flex; gap: 12px; align-items: center; }
+
+.seal {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 14px;
+  background: var(--seal);
+  color: white;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.brand strong {
+  display: block;
+  font-family: "Palatino Linotype", "Songti SC", serif;
+  font-size: 28px;
+  letter-spacing: 0.08em;
+}
+
+.brand em {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-style: normal;
+  font-size: 13px;
+}
+
+.industries { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+
+.industries button, .samples button, .chips button, .sheet-bar button, .teach button {
+  border: 1px solid var(--line);
+  background: rgba(255, 252, 247, 0.7);
+  border-radius: 999px;
+  padding: 5px 10px;
+}
+
+.industries button.on {
+  background: var(--seal);
+  color: white;
+  border-color: var(--seal);
+}
+
+.workspace {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 18px;
+  padding: 8px 28px 28px;
+}
+
+.sheet, aside section {
+  background: var(--paper);
+  border: 1px solid rgba(29, 25, 20, 0.08);
+  box-shadow: 0 16px 40px rgba(7, 120, 58, 0.08);
+}
+
+.sheet { display: flex; flex-direction: column; min-height: 640px; }
+
+.sheet-bar, aside section header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.sheet-bar { color: var(--muted); font-size: 13px; }
+
+.detect { margin-right: auto; color: var(--gold); }
+
+.editor-wrap { position: relative; flex: 1; display: flex; }
+
+textarea {
+  width: 100%;
+  border: 0;
+  resize: none;
+  outline: none;
+  background: transparent;
+  padding: 22px 22px 148px;
+  line-height: 1.75;
+  font-size: 18px;
+}
+
+.ime {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 14px;
+  padding: 10px;
+  background: white;
+  border: 1px solid #d7eadf;
+  box-shadow: 0 10px 30px rgba(7, 120, 58, 0.08);
+}
+
+.preedit, .hint, .quiet { color: var(--muted); }
+
+.preedit { display: flex; justify-content: space-between; font-size: 13px; letter-spacing: 0.04em; }
+
+.cands { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+.cand {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  border: 1px solid transparent;
+  background: #eef8f2;
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+
+.cand.on { background: var(--seal); color: white; }
+
+.cand i { font-style: normal; opacity: 0.7; }
+
+.cand em { font-style: normal; opacity: 0.72; }
+
+.cand small, .hot small, .chips small { color: var(--gold); font-size: 11px; }
+
+.cand.on small, .cand.on em, .cand.on i { color: rgba(255, 255, 255, 0.8); }
+
+.hint, .quiet { margin: 8px 0 0; font-size: 12px; }
+
+.samples { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 16px 14px; }
+
+aside { display: flex; flex-direction: column; gap: 12px; }
+
+aside section { padding-bottom: 12px; }
+
+aside h2 { margin: 0; font-size: 16px; font-family: "Palatino Linotype", "Songti SC", serif; }
+
+aside header label, .teach { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; }
+
+aside section header, aside .quiet, aside .chips, aside .hot, aside .issues, aside .teach { padding-left: 14px; padding-right: 14px; }
+
+.issues, .hot { list-style: none; margin: 8px 0 0; padding: 0 14px; }
+
+.issues button, .hot button {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.issues b { color: var(--seal); margin-right: 6px; }
+
+.issues small, .hot small { display: block; color: var(--muted); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+
+.chips button { display: inline-flex; gap: 6px; align-items: center; }
+
+.teach { margin-top: 8px; }
+
+.teach input {
+  flex: 1;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 999px;
+  padding: 6px 10px;
+}
+
+.teach button { background: var(--pine); color: white; border-color: var(--pine); }
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  background: #173024;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+button:disabled { opacity: 0.45; cursor: default; }
+
+.sysbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 28px 8px;
+  padding: 8px 12px;
+  background: var(--seal);
+  color: white;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.sysbar button {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  background: transparent;
+  color: white;
+  border-radius: 999px;
+  padding: 5px 12px;
+  white-space: nowrap;
+}
+
+.float-shell {
+  min-height: 100vh;
+  padding: 12px 14px 10px;
+  background: var(--paper);
+}
+
+.float-key {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+@media (max-width: 980px) {
+  .workspace { grid-template-columns: 1fr; }
+  .top { flex-direction: column; align-items: flex-start; }
+  .sheet { min-height: 70vh; }
+}
