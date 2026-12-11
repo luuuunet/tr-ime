@@ -15,6 +15,7 @@ release
 
 # Build outputs and local typing data
 ime/windows/build/
+*.obj
 ime/dict/_incoming/
 ime/dict/_selftest-app/
 ime/dict/_ci-app/
